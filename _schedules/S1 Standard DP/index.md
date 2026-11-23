@@ -276,7 +276,7 @@ Each level has to be submitted by the date below.
     <tr><td class="date">Wed 11 Nov</td><td class="tag dp">DP</td><td>Final project — final proposal</td></tr>
     <tr><td class="date">Fri 27 Nov</td><td class="tag dp">DP</td><td>Final project — minimum viable product</td></tr>
     <tr><td class="date">Fri 11 Dec</td><td class="tag dp">DP</td><td>Final project — final product</td></tr>
-    <tr><td class="date">Wed 16 Dec</td><td class="tag dp">DP</td><td><b>Final presentation</b> <span class="mod">— 13:00-16:45, SP L1.07</span></td></tr>
+    <tr><td class="date">Wed 16 Dec</td><td class="tag dp">DP</td><td><b>Final presentation</b> <span class="mod">— 9:00-17:00, SP L0.10 (four blocks of seven presentations, starting 9:00, 10:30, 13:30 and 15:00)</span></td></tr>
   </tbody>
 </table>
 
